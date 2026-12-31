@@ -175,9 +175,11 @@ Star the repo if you find it useful!
 
 
 
+## 📈 Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Endpoint-Agent-Fleet-Management&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Endpoint-Agent-Fleet-Management&type=date&legend=top-left)
+
 ---
-
-
 
 **Made for IT administrators, SREs, security engineers, and open-source builders.**  
 
