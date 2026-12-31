@@ -184,3 +184,9 @@ Star the repo if you find it useful!
 **Made for IT administrators, SREs, security engineers, and open-source builders.**  
 
 Let's make endpoint and agent fleet management more open, automated, and secure.
+
+## 💖 Support
+
+Thank you for exploring **Awesome Endpoint & Agent Fleet Management**! If you found this curated directory helpful, please consider **starring**, **forking**, and **sharing** this repository with your team and community.
+
+☕ **[Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)**
