@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Elastic Fleet and Agent Management](https://elastic.co)**  
-
-  Centralized control plane within the Elastic Stack for deploying, configuring, upgrading, and monitoring Elastic Agents across servers and endpoints at scale.
-
-
-
-- **[Kandji](https://kandji.io)**  
-
-  Modern Apple device management (MDM) and endpoint security platform offering zero-touch deployment, automated app patching, and compliance enforcement for macOS, iOS, and iPadOS.
-
-
-
-- **[Jamf Pro](https://jamf.com)**  
-
-  Enterprise Apple ecosystem management platform delivering automated device enrollment, self-service app catalogs, OS updates, and endpoint security workflows.
-
-
-
-- **[Microsoft Intune](https://microsoft.com)**  
-
-  Cloud-based Unified Endpoint Management (UEM) service governing Windows, macOS, iOS, Android, and Linux devices with Conditional Access and app lifecycle policies.
-
-
-
-- **[Hexnode UEM](https://hexnode.com)**  
-
-  Multi-platform Unified Endpoint Management solution supporting kiosk lockdown, remote scripting, geofencing, and compliance tracking across desktop and mobile fleets.
-
-
-
-- **[NinjaOne](https://ninjaone.com)**  
-
-  Cloud-native Remote Monitoring and Management (RMM) and endpoint management platform featuring automated OS/third-party patching, remote access, and IT asset tracking.
-
-
-
-- **[Atera](https://atera.com)**  
-
-  All-in-one AI-powered RMM and PSA platform providing real-time endpoint monitoring, automated patch management, remote troubleshooting, and script execution.
-
-
-
-- **[Datto RMM (Kaseya)](https://datto.com)**  
-
-  Secure cloud-based RMM platform engineered for MSPs and IT teams to monitor, patch, automate, and remotely support distributed endpoint fleets.
-
-
-
-- **[JumpCloud](https://jumpcloud.com)**  
-
-  Open directory and cloud device management platform unifying identity, SSO, MFA, and cross-platform MDM policies for Mac, Windows, and Linux endpoints.
-
-
-
-- **[Omnissa Workspace ONE (formerly VMware)](https://omnissa.com)**  
-
-  Intelligence-driven digital workspace and UEM platform delivering unified access control, application delivery, and multi-OS endpoint lifecycle management.
+| Platform | Description | Pricing | Free Tier Limit |
+| :--- | :--- | :--- | :--- |
+| **[Elastic Fleet and Agent Management](https://elastic.co)** | Centralized control plane within the Elastic Stack for deploying, configuring, upgrading, and monitoring Elastic Agents across servers and endpoints at scale. | $95/mo (Elastic Cloud Standard) | 14-day free trial on Elastic Cloud; self-managed Basic tier is free forever (single-node/unlimited agents, core features) |
+| **[Kandji](https://kandji.io)** | Modern Apple device management (MDM) and endpoint security platform offering zero-touch deployment, automated app patching, and compliance enforcement for macOS, iOS, and iPadOS. | $4/device/mo (minimum 25 devices) | 14-day free trial with full MDM & security features, no CC required |
+| **[Jamf Pro](https://jamf.com)** | Enterprise Apple ecosystem management platform delivering automated device enrollment, self-service app catalogs, OS updates, and endpoint security workflows. | $4/device/mo (Jamf Pro) | 14-day free trial; Jamf Now free forever for up to 3 devices |
+| **[Microsoft Intune](https://microsoft.com)** | Cloud-based Unified Endpoint Management (UEM) service governing Windows, macOS, iOS, Android, and Linux devices with Conditional Access and app lifecycle policies. | $8/user/mo (Intune Plan 1) | 30-day free trial for up to 25 users |
+| **[Hexnode UEM](https://hexnode.com)** | Multi-platform Unified Endpoint Management solution supporting kiosk lockdown, remote scripting, geofencing, and compliance tracking across desktop and mobile fleets. | $1/device/mo (Express, min 15 devices) | 14-day free trial with full Enterprise features, no CC required |
+| **[NinjaOne](https://ninjaone.com)** | Cloud-native Remote Monitoring and Management (RMM) and endpoint management platform featuring automated OS/third-party patching, remote access, and IT asset tracking. | $3/endpoint/mo (estimated starting tier) | 14-day free trial with full RMM & patching features |
+| **[Atera](https://atera.com)** | All-in-one AI-powered RMM and PSA platform providing real-time endpoint monitoring, automated patch management, remote troubleshooting, and script execution. | $129/technician/mo (Pro, unlimited endpoints) | 30-day free trial, full Pro features, no CC required |
+| **[Datto RMM (Kaseya)](https://datto.com)** | Secure cloud-based RMM platform engineered for MSPs and IT teams to monitor, patch, automate, and remotely support distributed endpoint fleets. | $2.50/endpoint/mo (estimated starting tier) | 14-day free trial via guided MSP demo |
+| **[JumpCloud](https://jumpcloud.com)** | Open directory and cloud device management platform unifying identity, SSO, MFA, and cross-platform MDM policies for Mac, Windows, and Linux endpoints. | $9/user/mo (Device Management) | Free forever for up to 10 users and 10 devices |
+| **[Omnissa Workspace ONE (formerly VMware)](https://omnissa.com)** | Intelligence-driven digital workspace and UEM platform delivering unified access control, application delivery, and multi-OS endpoint lifecycle management. | $3.78/device/mo (Standard) | 30-day free trial via Workspace ONE sandbox |
 
 
 
