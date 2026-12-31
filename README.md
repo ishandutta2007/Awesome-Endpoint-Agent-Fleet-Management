@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome Endpoint &amp; Agent Fleet Management Banner" width="100%"/>
+</p>
+
 # Awesome Endpoint & Agent Fleet Management
 
 ## Top Unified Endpoint Management (UEM), MDM, RMM & Telemetry Agent Ecosystem

@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="100%" height="360">
+  <defs>
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="50%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <radialGradient id="orb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#818cf8" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e293b" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="360" rx="16" fill="url(#bg-grad)"/>
+  <rect width="1200" height="360" rx="16" fill="url(#grid)" opacity="0.6"/>
+
+  <!-- Animated Glowing Orbs -->
+  <circle cx="220" cy="100" r="180" fill="url(#orb1)">
+    <animate attributeName="cx" values="220;280;220" dur="10s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="100;140;100" dur="8s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="980" cy="250" r="210" fill="url(#orb2)">
+    <animate attributeName="cx" values="980;920;980" dur="12s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="250;210;250" dur="9s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Animated Fleet Telemetry Nodes (Background) -->
+  <g opacity="0.35" stroke="#38bdf8" stroke-width="1.5" fill="none">
+    <line x1="880" y1="120" x2="1020" y2="90"/>
+    <line x1="880" y1="120" x2="1050" y2="180"/>
+    <line x1="880" y1="120" x2="960" y2="250"/>
+    <circle cx="880" cy="120" r="8" fill="#38bdf8">
+      <animate attributeName="r" values="7;10;7" dur="3s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1020" cy="90" r="5" fill="#818cf8"/>
+    <circle cx="1050" cy="180" r="6" fill="#34d399"/>
+    <circle cx="960" cy="250" r="5" fill="#38bdf8"/>
+  </g>
+
+  <!-- Foreground Title & Subtitle (High Paint Order) -->
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+    <rect x="64" y="64" width="180" height="28" rx="14" fill="#1e293b" stroke="#38bdf8" stroke-width="1" stroke-opacity="0.5"/>
+    <text x="154" y="82" text-anchor="middle" font-size="12" font-weight="600" fill="#38bdf8" letter-spacing="1">CURATED ECOSYSTEM</text>
+
+    <text x="64" y="142" font-size="40" font-weight="800" fill="#f8fafc" letter-spacing="-0.5">
+      Awesome Endpoint &amp; Agent
+    </text>
+    <text x="64" y="192" font-size="40" font-weight="800" fill="#38bdf8" letter-spacing="-0.5">
+      Fleet Management
+    </text>
+
+    <text x="64" y="236" font-size="17" fill="#94a3b8">
+      Unified Endpoint Management (UEM), MDM, RMM, OpenTelemetry OpAMP &amp; Zero-Touch Provisioning
+    </text>
+
+    <!-- Feature Pills -->
+    <g transform="translate(64, 268)">
+      <rect x="0" y="0" width="120" height="32" rx="16" fill="#0f172a" stroke="#334155" stroke-width="1"/>
+      <text x="60" y="21" text-anchor="middle" font-size="13" font-weight="600" fill="#e2e8f0">UEM &amp; MDM</text>
+
+      <rect x="134" y="0" width="136" height="32" rx="16" fill="#0f172a" stroke="#334155" stroke-width="1"/>
+      <text x="202" y="21" text-anchor="middle" font-size="13" font-weight="600" fill="#e2e8f0">RMM &amp; Patching</text>
+
+      <rect x="284" y="0" width="160" height="32" rx="16" fill="#0f172a" stroke="#334155" stroke-width="1"/>
+      <text x="364" y="21" text-anchor="middle" font-size="13" font-weight="600" fill="#e2e8f0">Telemetry Agents</text>
+
+      <rect x="458" y="0" width="140" height="32" rx="16" fill="#0f172a" stroke="#334155" stroke-width="1"/>
+      <text x="528" y="21" text-anchor="middle" font-size="13" font-weight="600" fill="#e2e8f0">Open-Source</text>
+    </g>
+  </g>
+</svg>
