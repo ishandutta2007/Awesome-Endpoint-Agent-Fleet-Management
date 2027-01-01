@@ -67,76 +67,76 @@ The global Unified Endpoint Management (UEM) and Remote Monitoring & Management 
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[Ansible](https://github.com/ansible/ansible)** [![GitHub stars](https://img.shields.io/github/stars/ansible/ansible?style=social&color=white)](https://github.com/ansible/ansible/stargazers)  
+- **[Ansible](https://github.com/ansible/ansible)** [![GitHub_Stars](https://img.shields.io/github/stars/ansible/ansible?style=social&color=white)](https://github.com/ansible/ansible/stargazers)  
   Agentless open-source IT automation and configuration management engine for orchestrating fleet-wide software deployments, patching, and state enforcement.
 
-- **[Osquery](https://github.com/osquery/osquery)** [![GitHub stars](https://img.shields.io/github/stars/osquery/osquery?style=social&color=white)](https://github.com/osquery/osquery/stargazers)  
+- **[Osquery](https://github.com/osquery/osquery)** [![GitHub_Stars](https://img.shields.io/github/stars/osquery/osquery?style=social&color=white)](https://github.com/osquery/osquery/stargazers)  
   Foundational open-source endpoint visibility agent exposing macOS, Windows, and Linux systems as high-performance relational SQL tables for fleet-wide querying.
 
-- **[Vector](https://github.com/vectordotdev/vector)** [![GitHub stars](https://img.shields.io/github/stars/vectordotdev/vector?style=social&color=white)](https://github.com/vectordotdev/vector/stargazers)  
+- **[Vector](https://github.com/vectordotdev/vector)** [![GitHub_Stars](https://img.shields.io/github/stars/vectordotdev/vector?style=social&color=white)](https://github.com/vectordotdev/vector/stargazers)  
   High-performance, Rust-based observability data pipeline and endpoint telemetry agent for collecting, transforming, and routing logs and metrics across fleets.
 
-- **[Salt (SaltStack)](https://github.com/saltstack/salt)** [![GitHub stars](https://img.shields.io/github/stars/saltstack/salt?style=social&color=white)](https://github.com/saltstack/salt/stargazers)  
+- **[Salt (SaltStack)](https://github.com/saltstack/salt)** [![GitHub_Stars](https://img.shields.io/github/stars/saltstack/salt?style=social&color=white)](https://github.com/saltstack/salt/stargazers)  
   Event-driven open-source infrastructure automation and remote execution engine using high-speed minion agents to manage thousands of endpoints in parallel.
 
-- **[Wazuh](https://github.com/wazuh/wazuh)** [![GitHub stars](https://img.shields.io/github/stars/wazuh/wazuh?style=social&color=white)](https://github.com/wazuh/wazuh/stargazers)  
+- **[Wazuh](https://github.com/wazuh/wazuh)** [![GitHub_Stars](https://img.shields.io/github/stars/wazuh/wazuh?style=social&color=white)](https://github.com/wazuh/wazuh/stargazers)  
   Comprehensive open-source XDR and SIEM platform featuring centralized agent fleet configuration, file integrity monitoring, vulnerability detection, and active response.
 
-- **[netboot.xyz](https://github.com/netbootxyz/netboot.xyz)** [![GitHub stars](https://img.shields.io/github/stars/netbootxyz/netboot.xyz?style=social&color=white)](https://github.com/netbootxyz/netboot.xyz/stargazers)  
+- **[netboot.xyz](https://github.com/netbootxyz/netboot.xyz)** [![GitHub_Stars](https://img.shields.io/github/stars/netbootxyz/netboot.xyz?style=social&color=white)](https://github.com/netbootxyz/netboot.xyz/stargazers)  
   Open-source PXE network booting and automated bare-metal/workstation OS provisioning platform for rapid endpoint fleet imaging.
 
-- **[Puppet](https://github.com/puppetlabs/puppet)** [![GitHub stars](https://img.shields.io/github/stars/puppetlabs/puppet?style=social&color=white)](https://github.com/puppetlabs/puppet/stargazers)  
+- **[Puppet](https://github.com/puppetlabs/puppet)** [![GitHub_Stars](https://img.shields.io/github/stars/puppetlabs/puppet?style=social&color=white)](https://github.com/puppetlabs/puppet/stargazers)  
   Mature open-source declarative configuration management tool ensuring continuous state enforcement and drift remediation across server and workstation fleets.
 
-- **[Chef Infra](https://github.com/chef/chef)** [![GitHub stars](https://img.shields.io/github/stars/chef/chef?style=social&color=white)](https://github.com/chef/chef/stargazers)  
+- **[Chef Infra](https://github.com/chef/chef)** [![GitHub_Stars](https://img.shields.io/github/stars/chef/chef?style=social&color=white)](https://github.com/chef/chef/stargazers)  
   Code-driven open-source automation platform transforming endpoint and server infrastructure configurations into testable, version-controlled Ruby recipes.
 
-- **[MeshCentral](https://github.com/Ylianst/MeshCentral)** [![GitHub stars](https://img.shields.io/github/stars/Ylianst/MeshCentral?style=social&color=white)](https://github.com/Ylianst/MeshCentral/stargazers)  
+- **[MeshCentral](https://github.com/Ylianst/MeshCentral)** [![GitHub_Stars](https://img.shields.io/github/stars/Ylianst/MeshCentral?style=social&color=white)](https://github.com/Ylianst/MeshCentral/stargazers)  
   Lightweight, self-hosted open-source remote computer management web server supporting Intel AMT, remote desktop, terminal access, and file transfers across fleets.
 
-- **[GLPI](https://github.com/glpi-project/glpi)** [![GitHub stars](https://img.shields.io/github/stars/glpi-project/glpi?style=social&color=white)](https://github.com/glpi-project/glpi/stargazers)  
+- **[GLPI](https://github.com/glpi-project/glpi)** [![GitHub_Stars](https://img.shields.io/github/stars/glpi-project/glpi?style=social&color=white)](https://github.com/glpi-project/glpi/stargazers)  
   Open-source IT Asset Management (ITAM) platform with automated endpoint inventory agents, software tracking, and service desk integration.
 
-- **[Fleet (FleetDM)](https://github.com/fleetdm/fleet)** [![GitHub stars](https://img.shields.io/github/stars/fleetdm/fleet?style=social&color=white)](https://github.com/fleetdm/fleet/stargazers)  
+- **[Fleet (FleetDM)](https://github.com/fleetdm/fleet)** [![GitHub_Stars](https://img.shields.io/github/stars/fleetdm/fleet?style=social&color=white)](https://github.com/fleetdm/fleet/stargazers)  
   Leading open-source device management (MDM) and osquery fleet orchestration platform for macOS, Windows, Linux, and Chromebooks with GitOps policy workflows.
 
-- **[Velociraptor](https://github.com/Velocidex/velociraptor)** [![GitHub stars](https://img.shields.io/github/stars/Velocidex/velociraptor?style=social&color=white)](https://github.com/Velocidex/velociraptor/stargazers)  
+- **[Velociraptor](https://github.com/Velocidex/velociraptor)** [![GitHub_Stars](https://img.shields.io/github/stars/Velocidex/velociraptor?style=social&color=white)](https://github.com/Velocidex/velociraptor/stargazers)  
   Scalable open-source endpoint monitoring, digital forensics, and incident response (DFIR) platform capable of hunting and collecting artifacts across tens of thousands of hosts.
 
-- **[Santa](https://github.com/google/santa)** [![GitHub stars](https://img.shields.io/github/stars/google/santa?style=social&color=white)](https://github.com/google/santa/stargazers)  
+- **[Santa](https://github.com/google/santa)** [![GitHub_Stars](https://img.shields.io/github/stars/google/santa?style=social&color=white)](https://github.com/google/santa/stargazers)  
   Open-source binary authorization and execution control agent for macOS monitoring and enforcing allow/block lists across enterprise endpoint fleets.
 
-- **[Tactical RMM](https://github.com/amidaware/tacticalrmm)** [![GitHub stars](https://img.shields.io/github/stars/amidaware/tacticalrmm?style=social&color=white)](https://github.com/amidaware/tacticalrmm/stargazers)  
+- **[Tactical RMM](https://github.com/amidaware/tacticalrmm)** [![GitHub_Stars](https://img.shields.io/github/stars/amidaware/tacticalrmm?style=social&color=white)](https://github.com/amidaware/tacticalrmm/stargazers)  
   Full-featured open-source Remote Monitoring and Management tool built with Django and Vue offering remote shell, patch management, automated scripts, and MeshCentral integration.
 
-- **[Munki](https://github.com/munki/munki)** [![GitHub stars](https://img.shields.io/github/stars/munki/munki?style=social&color=white)](https://github.com/munki/munki/stargazers)  
+- **[Munki](https://github.com/munki/munki)** [![GitHub_Stars](https://img.shields.io/github/stars/munki/munki?style=social&color=white)](https://github.com/munki/munki/stargazers)  
   Battle-tested open-source macOS software installation and self-service application management suite widely used to manage enterprise Mac fleets.
 
-- **[Grafana Alloy](https://github.com/grafana/alloy)** [![GitHub stars](https://img.shields.io/github/stars/grafana/alloy?style=social&color=white)](https://github.com/grafana/alloy/stargazers)  
+- **[Grafana Alloy](https://github.com/grafana/alloy)** [![GitHub_Stars](https://img.shields.io/github/stars/grafana/alloy?style=social&color=white)](https://github.com/grafana/alloy/stargazers)  
   Open-source OpenTelemetry Collector distribution with built-in Prometheus pipelines and fleet-wide remote configuration support.
 
-- **[MicroMDM](https://github.com/micromdm/micromdm)** [![GitHub stars](https://img.shields.io/github/stars/micromdm/micromdm?style=social&color=white)](https://github.com/micromdm/micromdm/stargazers)  
+- **[MicroMDM](https://github.com/micromdm/micromdm)** [![GitHub_Stars](https://img.shields.io/github/stars/micromdm/micromdm?style=social&color=white)](https://github.com/micromdm/micromdm/stargazers)  
   High-performance, API-first open-source Mobile Device Management server written in Go for automating Apple macOS and iOS device enrollment and configuration profiles.
 
-- **[Headwind MDM](https://github.com/hmdm-io/hmdm-server)** [![GitHub stars](https://img.shields.io/github/stars/hmdm-io/hmdm-server?style=social&color=white)](https://github.com/hmdm-io/hmdm-server/stargazers)  
+- **[Headwind MDM](https://github.com/hmdm-io/hmdm-server)** [![GitHub_Stars](https://img.shields.io/github/stars/hmdm-io/hmdm-server?style=social&color=white)](https://github.com/hmdm-io/hmdm-server/stargazers)  
   Enterprise-ready open-source Android Mobile Device Management platform supporting kiosk mode, remote app installation, device policies, and GPS tracking.
 
-- **[NanoMDM](https://github.com/micromdm/nanomdm)** [![GitHub stars](https://img.shields.io/github/stars/micromdm/nanomdm?style=social&color=white)](https://github.com/micromdm/nanomdm/stargazers)  
+- **[NanoMDM](https://github.com/micromdm/nanomdm)** [![GitHub_Stars](https://img.shields.io/github/stars/micromdm/nanomdm?style=social&color=white)](https://github.com/micromdm/nanomdm/stargazers)  
   Minimalist, scalable, cloud-native open-source Apple MDM server designed for microservices architectures and custom device management workflows.
 
-- **[OpenTelemetry OpAMP (opamp-go)](https://github.com/open-telemetry/opamp-go)** [![GitHub stars](https://img.shields.io/github/stars/open-telemetry/opamp-go?style=social&color=white)](https://github.com/open-telemetry/opamp-go/stargazers)  
+- **[OpenTelemetry OpAMP (opamp-go)](https://github.com/open-telemetry/opamp-go)** [![GitHub_Stars](https://img.shields.io/github/stars/open-telemetry/opamp-go?style=social&color=white)](https://github.com/open-telemetry/opamp-go/stargazers)  
   CNCF open-source network protocol and Go reference implementation for remotely configuring, monitoring, and upgrading large fleets of OpenTelemetry Collectors and agents.
 
-- **[OpenUEM](https://github.com/openuem/openuem-server)** [![GitHub stars](https://img.shields.io/github/stars/openuem/openuem-server?style=social&color=white)](https://github.com/openuem/openuem-server/stargazers)  
+- **[OpenUEM](https://github.com/openuem/openuem-server)** [![GitHub_Stars](https://img.shields.io/github/stars/openuem/openuem-server?style=social&color=white)](https://github.com/openuem/openuem-server/stargazers)  
   Modern open-source Unified Endpoint Management platform written in Go featuring software deployment, remote VNC/RDP assistance, hardware inventory, and compliance checks.
 
-- **[Bindplane OP](https://github.com/observIQ/bindplane-op)** [![GitHub stars](https://img.shields.io/github/stars/observIQ/bindplane-op?style=social&color=white)](https://github.com/observIQ/bindplane-op/stargazers)  
+- **[Bindplane OP](https://github.com/observIQ/bindplane-op)** [![GitHub_Stars](https://img.shields.io/github/stars/observIQ/bindplane-op?style=social&color=white)](https://github.com/observIQ/bindplane-op/stargazers)  
   Open-source OpenTelemetry Collector management plane enabling centralized configuration, topology visualization, and fleet rollouts for telemetry agents.
 
 ### 🧩 Additional Strong Open-Source Options
 
-- **[OCS Inventory NG](https://github.com/OCSInventory-NG/OCSInventory-Server)** [![GitHub stars](https://img.shields.io/github/stars/OCSInventory-NG/OCSInventory-Server?style=social&color=white)](https://github.com/OCSInventory-NG/OCSInventory-Server/stargazers) for automated cross-platform hardware/software inventory collection and package deployment across endpoint fleets.
-- **[Landscape Client / Canonical Landscape](https://github.com/canonical/landscape-client)** [![GitHub stars](https://img.shields.io/github/stars/canonical/landscape-client?style=social&color=white)](https://github.com/canonical/landscape-client/stargazers) for managing, patching, and auditing fleets of Ubuntu Linux desktops and servers.
+- **[OCS Inventory NG](https://github.com/OCSInventory-NG/OCSInventory-Server)** [![GitHub_Stars](https://img.shields.io/github/stars/OCSInventory-NG/OCSInventory-Server?style=social&color=white)](https://github.com/OCSInventory-NG/OCSInventory-Server/stargazers) for automated cross-platform hardware/software inventory collection and package deployment across endpoint fleets.
+- **[Landscape Client / Canonical Landscape](https://github.com/canonical/landscape-client)** [![GitHub_Stars](https://img.shields.io/github/stars/canonical/landscape-client?style=social&color=white)](https://github.com/canonical/landscape-client/stargazers) for managing, patching, and auditing fleets of Ubuntu Linux desktops and servers.
 - Many community **FleetDM GitOps query packs** and **OpenTelemetry OpAMP supervisor implementations** for automated fleet governance.
 
 
